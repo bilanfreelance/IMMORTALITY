@@ -292,7 +292,7 @@
     gsap.from('.step__t, .step__d', { y: 30, opacity: 0, duration: 1.2, stagger: .06, scrollTrigger: { trigger: '.steps', start: 'top 80%' } });
 
     /* LAB */
-    gsap.from('.tile', { y: 160, rotate: (i) => [10, -8, 6, -10, 8][i], opacity: 0, duration: 1.6, stagger: .09, scrollTrigger: { trigger: '.lab__strip', start: 'top 85%' }, clearProps: 'transform,opacity' });
+    gsap.from('.tile-wrap', { yPercent: 35, rotation: (i) => [8, -6, 5, -8, 6][i], opacity: 0, duration: 1.6, stagger: .09, scrollTrigger: { trigger: '.lab__strip', start: 'top 85%' } });
 
     /* QUOTE */
     gsap.from('.quote__mark', { scale: 0, rotate: -40, transformOrigin: '20% 80%', duration: 1.4, ease: 'back.out(1.6)', scrollTrigger: { trigger: '.quote', start: 'top 70%' } });

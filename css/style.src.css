@@ -295,7 +295,7 @@ main{overflow:hidden;position:relative}
   .cta-bar:hover .cta-bar__fill{transform:none}
   .cta-bar__t{font-size:64u;line-height:1;position:relative;overflow:hidden;display:block;height:1em}
   .roll{display:block;position:relative;transition:transform .8s var(--ease)}
-  .cta-bar:hover .roll{transform:translateY(-100%)}
+  .cta-bar:hover .roll{transform:translateY(-50%)}
   .cta-bar__ic{width:64u;height:64u;transition:transform .8s var(--ease)}
   .cta-bar:hover .cta-bar__ic{transform:rotate(45deg) scale(1.1)}
 
@@ -347,7 +347,7 @@ main{overflow:hidden;position:relative}
   .quote__av img{width:100%;height:100%;object-fit:cover}
   .quote__meta{display:flex;flex-direction:column;gap:14u;padding-top:12u}
   .quote__nav{display:flex;gap:20u}
-  .qbtn{width:80u;height:80u;border-radius:999u;border:1.5u solid var(--black);display:flex;align-items:center;justify-content:center;transition:background-color .4s,transform .4s}
+  .qbtn{width:80u;height:80u;border-radius:999u;border:1.5u solid var(--black);display:flex;align-items:center;justify-content:center;transition:background-color .4s}
   .qbtn img{width:28u;height:28u;transition:transform .5s var(--ease)}
   .qbtn--next{background:var(--black)}
   .qbtn--prev:hover{background:var(--black)}
@@ -391,7 +391,7 @@ main{overflow:hidden;position:relative}
   .news i{position:absolute;left:0;top:52u;width:433u;height:1px;background:var(--ink);transition:background-color .3s}
   .news:focus-within i{background:var(--lime)}
   .footer__word{font-size:200u;line-height:.9;color:var(--lime)}
-  .footer__word .char{display:inline-block;transition:transform .5s var(--ease),color .3s}
+  .footer__word .char{display:inline-block}
   .footer__bottom a:hover{opacity:.7}
 }
 

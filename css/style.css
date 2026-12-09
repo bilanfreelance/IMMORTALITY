@@ -295,7 +295,7 @@ main{overflow:hidden;position:relative}
   .cta-bar:hover .cta-bar__fill{transform:none}
   .cta-bar__t{font-size:calc(64 * var(--u));line-height:1;position:relative;overflow:hidden;display:block;height:1em}
   .roll{display:block;position:relative;transition:transform .8s var(--ease)}
-  .cta-bar:hover .roll{transform:translateY(-100%)}
+  .cta-bar:hover .roll{transform:translateY(-50%)}
   .cta-bar__ic{width:calc(64 * var(--u));height:calc(64 * var(--u));transition:transform .8s var(--ease)}
   .cta-bar:hover .cta-bar__ic{transform:rotate(45deg) scale(1.1)}
 
@@ -347,7 +347,7 @@ main{overflow:hidden;position:relative}
   .quote__av img{width:100%;height:100%;object-fit:cover}
   .quote__meta{display:flex;flex-direction:column;gap:calc(14 * var(--u));padding-top:calc(12 * var(--u))}
   .quote__nav{display:flex;gap:calc(20 * var(--u))}
-  .qbtn{width:calc(80 * var(--u));height:calc(80 * var(--u));border-radius:calc(999 * var(--u));border:calc(1.5 * var(--u)) solid var(--black);display:flex;align-items:center;justify-content:center;transition:background-color .4s,transform .4s}
+  .qbtn{width:calc(80 * var(--u));height:calc(80 * var(--u));border-radius:calc(999 * var(--u));border:calc(1.5 * var(--u)) solid var(--black);display:flex;align-items:center;justify-content:center;transition:background-color .4s}
   .qbtn img{width:calc(28 * var(--u));height:calc(28 * var(--u));transition:transform .5s var(--ease)}
   .qbtn--next{background:var(--black)}
   .qbtn--prev:hover{background:var(--black)}
@@ -391,7 +391,7 @@ main{overflow:hidden;position:relative}
   .news i{position:absolute;left:0;top:calc(52 * var(--u));width:calc(433 * var(--u));height:1px;background:var(--ink);transition:background-color .3s}
   .news:focus-within i{background:var(--lime)}
   .footer__word{font-size:calc(200 * var(--u));line-height:.9;color:var(--lime)}
-  .footer__word .char{display:inline-block;transition:transform .5s var(--ease),color .3s}
+  .footer__word .char{display:inline-block}
   .footer__bottom a:hover{opacity:.7}
 }
 
