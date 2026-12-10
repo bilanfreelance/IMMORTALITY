@@ -50,6 +50,9 @@
   }
 
   gsap.registerPlugin(ScrollTrigger, SplitText);
+  ScrollTrigger.clearScrollMemory('manual');
+  window.scrollTo(0, 0);
+  addEventListener('beforeunload', () => window.scrollTo(0, 0));
   gsap.defaults({ ease: 'expo.out' });
 
   /* ---------- smooth scroll ---------- */
