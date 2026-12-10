@@ -40,6 +40,14 @@ i{font-style:normal}
 ::selection{background:var(--lime);color:var(--black)}
 main{overflow:hidden;position:relative}
 
+/* custom scrollbar: narrow, acid thumb */
+::-webkit-scrollbar{width:6px;height:6px}
+::-webkit-scrollbar-track{background:#0f0f0f}
+::-webkit-scrollbar-thumb{background:var(--lime);border-radius:6px}
+::-webkit-scrollbar-thumb:hover{background:#f4ff6a}
+::-webkit-scrollbar-corner{background:#0f0f0f}
+@supports not selector(::-webkit-scrollbar){html{scrollbar-width:thin;scrollbar-color:var(--lime) #0f0f0f}}
+
 /* ---------- type ---------- */
 .d{font-family:"Nastup",sans-serif;font-weight:400;text-transform:uppercase;white-space:nowrap;font-kerning:normal}
 .lbl{font-family:"Geist Mono",ui-monospace,monospace;font-weight:400;text-transform:uppercase;line-height:1.3;letter-spacing:.04em;white-space:nowrap}
@@ -120,10 +128,12 @@ main{overflow:hidden;position:relative}
   .nav__burger,.menu{display:none!important}
 
   /* ---- HERO ---- */
-  .hero{overflow:hidden;background:var(--bg)}
+  .hero{overflow:hidden;background:var(--bg);--hh:max(900u,100vh);height:var(--hh)}
+  @supports (height:100svh){.hero{--hh:max(900u,100svh)}}
+  .hero .ab{top:calc(var(--hh) - (1080 - var(--y)) * var(--u))}
   .hero__title-wrap{width:1958.93u;height:452.35u;display:flex;align-items:center;justify-content:center;pointer-events:none}
   .hero__title{font-size:233.133u;line-height:.77;letter-spacing:-11.6566u;color:#fff;-webkit-text-stroke:2u #fff;paint-order:stroke fill;transform:rotate(8.07deg);will-change:transform}
-  .hero__media{width:1920u;height:1080.574u;pointer-events:none}
+  .hero .hero__media{width:1920u;top:calc(var(--hh) * -71 / 1080);height:calc(var(--hh) * 1080.574 / 1080);pointer-events:none}
   .hero__img,.hero__gl{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
   .hero__gl{opacity:0;transition:opacity .4s}
   .gl-ready .hero__gl{opacity:1}
