@@ -272,7 +272,7 @@
       gsap.to('.works__t1', { xPercent: 6, ease: 'none', scrollTrigger: { trigger: '.works__head', start: 'top bottom', end: 'bottom top', scrub: true } });
       gsap.fromTo('.case--tall', { y: 120 }, { y: -40, ease: 'none', scrollTrigger: { trigger: '.cases', start: 'top bottom', end: 'bottom top', scrub: true } });
       gsap.fromTo('.case--sm:nth-of-type(4)', { y: 100 }, { y: -60, ease: 'none', scrollTrigger: { trigger: '.case--sm', start: 'top bottom', end: 'bottom top', scrub: true } });
-      gsap.to('.sticker', { rotate: 372, ease: 'none', scrollTrigger: { trigger: '.works', start: 'top bottom', end: 'bottom top', scrub: 1 } });
+      gsap.fromTo('.sticker', { rotate: -14, y: 40 }, { rotate: 30, y: -40, ease: 'none', scrollTrigger: { trigger: '.case--xl', start: 'top bottom', end: 'bottom top', scrub: 1 } });
       gsap.from('.sticker-wrap', { scale: 0, duration: 1.2, ease: 'back.out(2)', scrollTrigger: { trigger: '.case--xl', start: 'top 70%' } });
     });
     if (FINE) $$('.case').forEach(c => { const im = $('.case__cover img', c);
